@@ -48,10 +48,10 @@
 ### 🔹 Frameworks / Tools
 | Technology | Level |
 |-----------|-------|
-| **Spring Boot** | ![SB level](https://img.shields.io/badge/Intermediate-60%25-yellow) |
+| **Blockchain** | ![Blockchain level](https://img.shields.io/badge/Intermediate-90%25-darkgreen) |
 | **HTML / CSS** | ![Frontend level](https://img.shields.io/badge/Advanced-85%25-green) |
 | **Git & GitHub** | ![Git level](https://img.shields.io/badge/Advanced-80%25-green) |
-| **Blockchain** | ![Blockchain level](https://img.shields.io/badge/Intermediate-50%25-orange) |
+| **Spring Boot** | ![SB level](https://img.shields.io/badge/Intermediate-40%25-orange) |
 
 ---
 
