@@ -38,10 +38,10 @@
 ### 🔹 Programming Languages
 | Technology | Level |
 |-----------|-------|
-| **Java** | ![Java level](https://img.shields.io/badge/Expert-90%25-darkgreen) |
 | **Python** | ![Python level](https://img.shields.io/badge/Expert-90%25-darkgreen) |
+| **Solidity** | ![Solidity level](https://img.shields.io/badge/Learning-90%25-darkgreen) |
 | **JavaScript** | ![JS level](https://img.shields.io/badge/Intermediate-65%25-yellow) |
-| **Solidity** | ![Solidity level](https://img.shields.io/badge/Learning-40%25-orange) |
+| **Java** | ![Java level](https://img.shields.io/badge/Expert-40%25-orange) |
 
 ---
 
